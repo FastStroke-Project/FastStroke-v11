@@ -17,7 +17,7 @@ def main():
     # Eğitimi Başlat
     model.train(
         data='TeleStroke.v1i.yolov11/data.yaml',  # BURAYI BÖYLE GÜNCELLE
-        epochs=100, 
+        epochs=140, 
         imgsz=640, 
         batch=4, 
         workers=0, 

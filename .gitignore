@@ -1,0 +1,8 @@
+TeleStroke.v1i.yolov11/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+datasets/
+runs/detect/*/weights/last.pt
+runs/detect/*/args.yaml
